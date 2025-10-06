@@ -1,5 +1,6 @@
 /* Reset básico */
 * {
+<<<<<<< HEAD
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -9,10 +10,22 @@ body {
     font-family: Arial, sans-serif;
     background: #f2f2f2;
     color: #333;
+=======
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #333;
+>>>>>>> e91521107b1dd6d5ae6a5266884a6225fdf24aff
 }
 
 /* Cabeçalho */
 header {
+<<<<<<< HEAD
     background: #17991e;
     color: white;
     padding: 15px 0;
@@ -145,4 +158,48 @@ footer {
   color: white;
   padding: 15px 0;
   margin-top: 30px;
+=======
+  background: #17991e;
+  color: white;
+  padding: 10px 0;
+}
+
+header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+header .logo {
+  flex: 1;
+  text-align: left;
+  font-size: 30px;
+}
+
+nav {
+  flex: 3;
+  text-align: center; /* centraliza o menu */
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 8px;
+}
+
+nav ul li a:hover {
+  background: #4caf50;
+  border-radius: 4px;
+>>>>>>> e91521107b1dd6d5ae6a5266884a6225fdf24aff
 }
